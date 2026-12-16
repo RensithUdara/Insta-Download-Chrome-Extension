@@ -4,6 +4,7 @@ Chrome Web Store Package Creator
 Creates a .zip file ready for Chrome Web Store submission
 """
 
+import utils.net
 import utils.clients
 import utils.http_session
 import utils.transport
